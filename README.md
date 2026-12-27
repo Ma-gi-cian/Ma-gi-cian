@@ -1,4 +1,4 @@
-Hi, I'm Aditya. I do performance modelling at MIPS by GF.
+Aditya Jha, performance modelling at MIPS by GF
 
 ### RISC-V simulators
 
