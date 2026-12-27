@@ -22,3 +22,12 @@ Aditya Jha, performance modelling at MIPS by GF
 | pandas [#62960](https://github.com/pandas-dev/pandas/pull/62960) | `convert_dtypes` didn't handle complex numbers | Complex columns are now left as they are |
 | Keras [#21614](https://github.com/keras-team/keras/pull/21614) | `StringLookup` turns words into ids and back. On PyTorch it didn't return PyTorch types. | Lookups return a `torch.Tensor`, and reverse lookups a Python list |
 | OpenCV [#27641](https://github.com/opencv/opencv/pull/27641) | `Subdiv2D` does Delaunay triangulation, but only took whole-number bounds | Support for float rectangles, for very small coordinates |
+
+### Currently looking into
+
+The harder problems close to the hardware:
+
+- **Out-of-order memory systems:** load/store queues, MSHRs, and prefetchers that help without flooding the cache
+- **Vector execution:** how one RVV instruction becomes many uops, and where the cycles go
+- **ML compilers, down to the metal:** following a JAX function through StableHLO and XLA to the machine code that runs
+- **LLM inference on CPUs:** quantized kernels, cache behaviour and memory bandwidth limits
