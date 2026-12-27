@@ -29,5 +29,5 @@ The harder problems close to the hardware:
 
 - **Out-of-order memory systems:** load/store queues, MSHRs, and prefetchers that help without flooding the cache
 - **Vector execution:** how one RVV instruction becomes many uops, and where the cycles go
-- **ML compilers, down to the metal:** following a JAX function through StableHLO and XLA to the machine code that runs
+- **ML compilers:** how a model gets lowered, fused and vectorized on its way to machine code
 - **LLM inference on CPUs:** quantized kernels, cache behaviour and memory bandwidth limits
